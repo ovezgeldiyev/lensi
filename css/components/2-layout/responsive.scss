@@ -1,0 +1,330 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  @include hero-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  h1 {
+    font-size: 60px;
+    line-height: 118%;
+  }
+  @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .button {
+    font-size: 16px;
+    line-height: 18px;
+  }
+  .auto__container {
+    padding: 0 30px;
+  }
+  .main {
+    padding-top: 88px;
+  }
+  h1 {
+    font-size: 55px;
+    &.sm {
+      font-size: 45px;
+      line-height: 120%;
+    }
+  }
+  h2 {
+    font-size: 45px;
+    line-height: 120%;
+  }
+  h3 {
+    font-size: 35px;
+    line-height: 120%;
+  }
+  .send {
+    width: 50px;
+    height: 50px;
+  }
+  .modall {
+    padding: 30px;
+  }
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+  @include hero-xlg-xxlg;
+  @include accept-xlg-xxlg;
+  @include services-xlg-xxlg;
+  @include mission-xlg-xxlg;
+  @include reference-xlg-xxlg;
+  @include join-xlg-xxlg;
+  // about page
+  @include about-xlg-xxlg;
+  @include symptom-xlg-xxlg;
+  @include pricing-xlg-xxlg;
+  @include exam-xlg-xxlg;
+  @include branches-xlg-xxlg;
+  @include work-xlg-xxlg;
+  @include approach-xlg-xxlg;
+  @include team-xlg-xxlg;
+  @include customers-xlg-xxlg;
+  @include contact-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  .main {
+    padding-top: 70px;
+  }
+  h1 {
+    font-size: 50px;
+    &.sm {
+      font-size: 40px;
+    }
+  }
+  h2 {
+    font-size: 40px;
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include hero-lg-xlg;
+  @include footer-lg-xlg;
+  // about page
+}
+// 930px
+@include md-lg {
+  h1 {
+    font-size: 45px;
+
+  }
+  h3 {
+    font-size: 32px;
+  }
+  h4 {
+    font-size: 28px;
+    line-height: 120%;
+  }
+  @include hero-md-lg;
+  @include accept-md-lg;
+  @include services-md-lg;
+  @include mission-md-lg;
+  @include reference-md-lg;
+  @include footer-md-lg;
+  // about page
+  @include about-md-lg;
+  @include symptom-md-lg;
+  @include pricing-md-lg;
+  @include branches-md-lg;
+  @include work-md-lg;
+  @include team-md-lg;
+  @include customers-md-lg;
+  @include contact-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 40px;
+    &.sm {
+      font-size: 36px;
+    }
+  }
+  h2 {
+    font-size: 36px;
+    &.ex {
+      font-size: 18px;
+      line-height: 21px;
+      letter-spacing: 2.7px;
+    }
+  }
+  h3 {
+    font-size: 28px;
+  }
+  h4 {
+    font-size: 24px;
+  }
+  h5 {
+    font-size: 18px;
+    line-height: 21px;
+  }
+  h6 {
+    font-size: 18px;
+    line-height: 21px;
+    letter-spacing: 2.7px;
+  }
+  .send {
+    transform: translate(18px, -50%);
+  }
+  .video {
+    padding-bottom: 66%;
+  }
+  .modall {
+    padding: 20px;
+  }
+  @include hero-sm-md;
+  @include services-sm-md;
+  @include mission-sm-md;
+  @include join-sm-md;
+  // about page
+  @include branches-sm-md;
+  @include work-sm-md;
+  @include approach-sm-md;
+  @include team-sm-md;
+  @include contact-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  p {
+    &.big {
+      font-size: 18px;
+      line-height: 150%;
+    }
+  }
+  .table {
+    tr {
+      th {
+        padding: 12px 0;
+      }
+      td {
+        font-size: 14px;
+        line-height: 20px;
+        padding: 8px 0;
+      }
+    }
+    h5 {
+      font-size: 16px;
+      line-height: 20px;
+    }
+  }
+  @include hero-sm-md-extra;
+  @include accept-sm-md-extra;
+  @include services-sm-md-extra;
+  @include reference-sm-md-extra;
+  @include footer-sm-md-extra;
+  // about page
+  @include exam-sm-md-extra;
+  @include team-sm-md-extra;
+  @include customers-sm-md-extra;
+  @include contact-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  .main {
+    padding-top: 60px;
+  }
+  h1 {
+    font-size: 34px;
+    &.sm {
+      font-size: 34px;
+    }
+  }
+  h2 {
+    font-size: 34px;
+  }
+  h4 {
+    font-size: 22px;
+  }
+  body {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  p {
+    &.big {
+      font-size: 16px;
+    }
+  }
+  .table {
+    tr {
+      th {
+        padding: 10px 0;
+      }
+      td {
+        font-size: 12px;
+        line-height: 16px;
+        padding: 8px 0;
+      }
+    }
+    h5 {
+      font-size: 14px;
+      line-height: 18px;
+    }
+  }
+  .input {
+    input,
+    textarea {
+      padding: 14px 20px;
+      font-size: 14px;
+      line-height: 22px;
+      border-radius: 5px;
+    }
+  }
+  .check {
+    &__box {
+      margin-top: 0;
+    }
+    p {
+      font-size: 14px;
+    }
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  @include hero-xsm-sm;
+  @include join-xsm-sm;
+  // about page
+  @include symptom-xsm-sm;
+  @include about-xsm-sm;
+  @include pricing-xsm-sm;
+  @include branches-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  .table {
+    tr {
+      th {
+        padding: 8px 0;
+      }
+      td {
+        font-size: 11px;
+        line-height: 14px;
+        padding: 8px 0;
+      }
+    }
+    h5 {
+      font-size: 12px;
+      line-height: 16px;
+    }
+  }
+  @include hero-xxsm-xsm;
+  @include footer-xxsm-xsm;
+}
+// 400px
+@include xxxsm-xxsm {
+  h1 {
+    font-size: 28px;
+    &.sm {
+      font-size: 28px;
+    }
+  }
+  h2 {
+    font-size: 28px;
+    &.ex {
+      font-size: 16px;
+      line-height: 20px;
+      letter-spacing: 1.7px;
+    }
+  }
+  h3 {
+    font-size: 22px;
+  }
+  h4 {
+    font-size: 20px;
+  }
+  h6 {
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 1.7px;
+  }
+  // @include hero-xxxsm-xxsm;
+}

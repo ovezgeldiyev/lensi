@@ -1,0 +1,115 @@
+.contact {
+  margin: 90px 0 90px;
+  &__inner {
+    padding: 97px 40px 110px;
+    background-color: rgba($color: #d7c6b1, $alpha: 0.25);
+    border-radius: 60px 16px 16px 16px;
+    position: relative;
+    max-width: 1205px;
+    &-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+  }
+  &Form {
+    max-width: 880px;
+    margin: 0 auto;
+    &__row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    &__foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+    .input {
+      &__outer {
+        width: calc(50% - 12px);
+        max-width: 420px;
+        margin: 3px 0;
+        &.big {
+          width: 100%;
+          max-width: unset;
+        }
+      }
+    }
+    .check {
+      width: calc(100% - 200px);
+      max-width: 650px;
+    }
+    .button {
+      width: 180px;
+    }
+  }
+}
+// 1180px
+@mixin contact-xlg-xxlg {
+  .contact {
+    margin: 60px 0;
+    &__inner {
+      padding: 70px 30px;
+      &-title {
+        margin-bottom: 40px;
+      }
+    }
+  }
+}
+// 930px
+@mixin contact-md-lg {
+  .contact {
+    margin: 50px 0;
+    &__inner {
+      padding: 50px 30px;
+      &-title {
+        margin-bottom: 30px;
+      }
+    }
+  }
+}
+// 750px
+@mixin contact-sm-md {
+  .contact {
+    &__inner {
+      padding: 40px 20px;
+      border-radius: 50px 12px 12px 12px;
+      &-title {
+        margin-bottom: 22px;
+      }
+    }
+    &Form {
+      .input {
+        &__outer  {
+          width: calc(50% - 6px);
+        }
+      }
+    }
+  }
+}
+// 650px
+@mixin contact-sm-md-extra {
+  .contact {
+    &Form {
+      &__row {
+        flex-direction: column;
+      }
+      &__foot {
+        flex-direction: column;
+        align-items:center;
+      }
+      .check {
+        width: 100%;
+        max-width: unset;
+        margin-bottom: 24px;
+      }
+      .input {
+        &__outer  {
+          width: 100%;
+          max-width: unset;
+        }
+      }
+    }
+  }
+}
